@@ -10,9 +10,15 @@ body{
 	background: rgb(0, 150, 250, 1.0);
 	font-family: sans-serif;
 }
+.mutedtext{
+	font-size: 12px;
+	opacity: 0.7;
+	font-weight: 500;
+	line-height: 16px;
+}
 main{
 	width: clamp(300px, 40%, 600px);
-	min-height: 300px;
+	min-height: 100px;
 	background: white;
 	margin: 100px auto;
 	border-radius: 8px;
@@ -23,11 +29,37 @@ main h2{
 	text-align: center;
 }
 main input{
-	width: 95%;
+	
 	padding: 8px;
 	border-radius: 5px;
 	border: 1px solid rgb(0, 0, 0, 0.5);
+/*	margin-bottom: 10px;*/
+	
+}
+.searchcontainer{
+	position: relative;
 	margin-top: 25px;
+	width: 100%;
+}
+.searchcontainer span{
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	right: 5px;
+	cursor: pointer;
+	visibility: hidden;
+
+}
+.searchcontainer i{
+	position: absolute;
+	left: 10px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: gray;
+}
+.searchcontainer input{
+	padding-left: 30px;
+	width: 90%;
 }
 .wordinfo{
 	margin-top: 15px;
@@ -59,4 +91,22 @@ hr{
 	opacity: 0.7;
 	display: inline-block;
 	margin-top: 6px;
+}
+.secndstep{
+	
+	height:0px;
+	opacity: 0;
+	overflow: hidden;
+	transition: all 0.8 ease;
+}
+.secndstep-active{
+	height: auto;
+	opacity: 1;
+}
+.highlight{
+	font-weight: 600;
+}
+.mt-4{
+	display: inline-block;
+	padding-top: 10px;
 }
